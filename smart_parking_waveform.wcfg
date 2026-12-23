@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="smart_parking_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="smart_parking_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="651.001 ns"></ZoomEndTime>
+      <Cursor1Time time="80.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="276"></NameColumnWidth>
+      <ValueColumnWidth column_width="120"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="16" />
+   <wvobject fp_name="/smart_parking_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/entry" type="logic">
+      <obj_property name="ElementShortName">entry</obj_property>
+      <obj_property name="ObjectShortName">entry</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/exit_car" type="logic">
+      <obj_property name="ElementShortName">exit_car</obj_property>
+      <obj_property name="ObjectShortName">exit_car</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/occupied" type="array">
+      <obj_property name="ElementShortName">occupied[3:0]</obj_property>
+      <obj_property name="ObjectShortName">occupied[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/available" type="array">
+      <obj_property name="ElementShortName">available[3:0]</obj_property>
+      <obj_property name="ObjectShortName">available[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/full" type="logic">
+      <obj_property name="ElementShortName">full</obj_property>
+      <obj_property name="ObjectShortName">full</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/empty" type="logic">
+      <obj_property name="ElementShortName">empty</obj_property>
+      <obj_property name="ObjectShortName">empty</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/entry" type="logic">
+      <obj_property name="ElementShortName">entry</obj_property>
+      <obj_property name="ObjectShortName">entry</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/exit_car" type="logic">
+      <obj_property name="ElementShortName">exit_car</obj_property>
+      <obj_property name="ObjectShortName">exit_car</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/occupied" type="array">
+      <obj_property name="ElementShortName">occupied[3:0]</obj_property>
+      <obj_property name="ObjectShortName">occupied[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/available" type="array">
+      <obj_property name="ElementShortName">available[3:0]</obj_property>
+      <obj_property name="ObjectShortName">available[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/full" type="logic">
+      <obj_property name="ElementShortName">full</obj_property>
+      <obj_property name="ObjectShortName">full</obj_property>
+   </wvobject>
+   <wvobject fp_name="/smart_parking_tb/empty" type="logic">
+      <obj_property name="ElementShortName">empty</obj_property>
+      <obj_property name="ObjectShortName">empty</obj_property>
+   </wvobject>
+</wave_config>
